@@ -1,0 +1,11 @@
+project_id,project_name,description,project_manager,start_date,end_date,budget,status,department,priority
+PROJ001,Website Redesign,Complete redesign of company website with modern UI/UX,EMP0003,2024-01-15,2024-06-30,75000,In Progress,Marketing,High
+PROJ002,Employee Portal,Internal employee self-service portal development,EMP0004,2024-02-01,2024-08-31,120000,Planning,Engineering,Medium
+PROJ003,Data Migration,Migrate legacy systems to cloud infrastructure,EMP0020,2024-03-01,2024-09-30,200000,In Progress,Engineering,Critical
+PROJ004,Customer Analytics,Implement customer behavior analytics platform,EMP0004,2024-04-01,2024-10-31,150000,Planning,Engineering,High
+PROJ005,HR System Upgrade,Upgrade HRIS system to latest version,EMP0002,2024-05-01,2024-11-30,80000,Planning,HR,Medium
+PROJ025,Employee Onboarding,Streamline new employee onboarding process,EMP0035,2024-01-01,2024-12-31,50000,In Progress,HR,Medium
+PROJ045,Q1 Marketing Campaign,Q1 product launch marketing campaign,EMP0025,2024-01-01,2024-03-31,100000,Completed,Marketing,High
+PROJ049,Infrastructure Monitoring,Implement comprehensive infrastructure monitoring,EMP0020,2024-06-01,2024-12-31,500000,In Progress,Engineering,High
+PROJ051,Q1 Marketing Campaign,Q1 2024 marketing campaign execution,EMP0025,2024-02-01,2024-04-30,150000,Completed,Marketing,High
+PROJ052,External Integration,Integration with external project management tools,EMP0015,2024-03-01,2024-09-30,90000,In Progress,Operations,Medium

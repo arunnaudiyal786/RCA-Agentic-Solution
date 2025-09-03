@@ -1,0 +1,9 @@
+2025-09-02 20:52:07,607 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:52:07,607 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_205207.log
+2025-09-02 20:52:07,607 - PlanningAgent - INFO - __init__:31 - Initialized PlanningAgent
+2025-09-02 20:52:07,700 - src.services.vector_service - INFO - setup_chroma:55 - Connected to existing collection: historical_tickets
+2025-09-02 20:52:07,711 - src.services.vector_service - INFO - setup_chroma:66 - Collection contains 97 documents
+2025-09-02 20:52:07,711 - CSVInspectorAgent - INFO - __init__:31 - Initialized CSVInspectorAgent
+2025-09-02 20:52:07,711 - ExecutionAgent - INFO - __init__:31 - Initialized ExecutionAgent
+2025-09-02 20:52:07,711 - ValidationAgent - INFO - __init__:31 - Initialized ValidationAgent
+2025-09-02 20:52:07,717 - langgraph_api.graph - INFO - register_graph:57 - {'graph_id': 'csv_research_agent', 'event': "Registering graph with id 'csv_research_agent'", 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_api.graph', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:52:07.717680Z'}

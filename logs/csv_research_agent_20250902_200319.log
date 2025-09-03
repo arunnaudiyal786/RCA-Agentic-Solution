@@ -1,0 +1,53 @@
+2025-09-02 20:03:19,521 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:03:19,522 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_200319.log
+2025-09-02 20:03:19,524 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:03:19,524 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_200319.log
+2025-09-02 20:03:19,524 - PlanningAgent - INFO - __init__:31 - Initialized PlanningAgent
+2025-09-02 20:03:19,656 - src.services.vector_service - INFO - setup_chroma:55 - Connected to existing collection: historical_tickets
+2025-09-02 20:03:19,667 - src.services.vector_service - INFO - setup_chroma:66 - Collection contains 97 documents
+2025-09-02 20:03:19,667 - CSVInspectorAgent - INFO - __init__:31 - Initialized CSVInspectorAgent
+2025-09-02 20:03:19,667 - ExecutionAgent - INFO - __init__:31 - Initialized ExecutionAgent
+2025-09-02 20:03:19,667 - ValidationAgent - INFO - __init__:31 - Initialized ValidationAgent
+2025-09-02 20:03:19,673 - src.core.workflow - WARNING - get_workflow_graph:385 - Could not generate graph visualization: Install grandalf to draw graphs: `pip install grandalf`.
+2025-09-02 20:03:19,673 - src.core.workflow - INFO - execute_workflow:354 - Starting workflow execution for ticket CSV-101
+2025-09-02 20:03:19,674 - src.core.workflow - INFO - _planning_node:120 - Starting planning phase for workflow 8c81d964-ac32-4a3c-a025-b26848f2ea02
+2025-09-02 20:03:19,674 - src.agents.planning_agent - INFO - execute:112 - Planning agent executing for ticket CSV-101
+2025-09-02 20:03:25,795 - src.agents.planning_agent - INFO - _analyze_ticket:185 - Ticket analysis completed successfully
+2025-09-02 20:03:25,817 - sentence_transformers.SentenceTransformer - INFO - __init__:219 - Use pytorch device_name: mps
+2025-09-02 20:03:25,818 - sentence_transformers.SentenceTransformer - INFO - __init__:227 - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-02 20:03:27,399 - src.utils.embeddings_utils - INFO - _initialize_model:56 - Initialized SentenceTransformer model: all-MiniLM-L6-v2
+2025-09-02 20:03:27,405 - src.utils.embeddings_utils - INFO - _load_cache:80 - Loaded 100 cached embeddings
+2025-09-02 20:03:27,477 - src.services.vector_service - ERROR - search_similar_tickets:224 - Failed to search similar tickets: Expected where operator to be one of $gt, $gte, $lt, $lte, $ne, $eq, $in, $nin, got $contains in query.
+2025-09-02 20:03:27,477 - src.agents.planning_agent - INFO - _retrieve_historical_context:223 - Retrieved 0 similar historical tickets
+2025-09-02 20:03:43,653 - src.agents.planning_agent - INFO - _generate_resolution_plan:272 - Generated resolution plan with 0 steps
+2025-09-02 20:03:43,654 - src.agents.planning_agent - INFO - execute:146 - Planning completed with confidence score: 0.77
+2025-09-02 20:03:43,654 - src.core.workflow - INFO - _planning_node:134 - Planning phase completed successfully
+2025-09-02 20:03:43,657 - src.core.workflow - INFO - _csv_inspection_node:144 - Starting CSV inspection phase
+2025-09-02 20:03:43,657 - src.agents.csv_inspector_agent - INFO - execute:39 - CSV Inspector agent executing
+2025-09-02 20:03:43,658 - src.agents.csv_inspector_agent - INFO - execute:51 - Inspecting CSV file: employees
+2025-09-02 20:03:43,666 - src.agents.csv_inspector_agent - INFO - _inspect_csv_file:176 - Inspected employees: 11 records, 1 issues
+2025-09-02 20:03:43,667 - src.agents.csv_inspector_agent - INFO - execute:78 - CSV inspection completed for 1 tables
+2025-09-02 20:03:43,668 - src.core.workflow - INFO - _csv_inspection_node:156 - CSV inspection phase completed successfully
+2025-09-02 20:03:43,669 - src.core.workflow - INFO - _human_approval_node:166 - Awaiting human approval
+2025-09-02 20:03:43,669 - src.core.workflow - INFO - _request_human_approval:313 - Human approval requested - waiting for input...
+2025-09-02 20:03:43,670 - src.core.workflow - INFO - _execution_node:188 - Starting execution phase
+2025-09-02 20:03:43,670 - src.agents.execution_agent - INFO - execute:31 - Execution agent starting
+2025-09-02 20:03:43,670 - src.agents.execution_agent - WARNING - execute:40 - Resolution plan has no steps to execute
+2025-09-02 20:03:43,670 - src.core.workflow - INFO - _execution_node:202 - Execution phase completed successfully
+2025-09-02 20:03:43,671 - src.core.workflow - INFO - _validation_node:212 - Starting validation phase
+2025-09-02 20:03:43,671 - src.agents.validation_agent - INFO - execute:38 - Validation agent starting comprehensive validation
+2025-09-02 20:03:43,671 - src.agents.validation_agent - WARNING - execute:44 - No execution results to validate
+2025-09-02 20:03:43,671 - src.core.workflow - INFO - _validation_node:226 - Validation phase completed successfully
+2025-09-02 20:03:43,672 - src.core.workflow - INFO - _completion_node:236 - Workflow completed
+2025-09-02 20:03:43,673 - src.core.workflow - ERROR - execute_workflow:365 - Workflow execution failed: 'NoneType' object has no attribute 'get'
+2025-09-02 20:03:43,674 - __main__ - ERROR - run_interactive_demo:205 - Workflow execution failed
+Traceback (most recent call last):
+  File "/Users/arunnaudiyal/Arun/AI/LangGraph/Phoenix/Code/main.py", line 192, in run_interactive_demo
+    self.display_execution_summary(final_state)
+  File "/Users/arunnaudiyal/Arun/AI/LangGraph/Phoenix/Code/main.py", line 118, in display_execution_summary
+    summary = StateManager.get_workflow_summary(state)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/arunnaudiyal/Arun/AI/LangGraph/Phoenix/Code/src/core/state.py", line 268, in get_workflow_summary
+    "approved" if state.get("human_feedback", {}).get("action") == "approve"
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'get'

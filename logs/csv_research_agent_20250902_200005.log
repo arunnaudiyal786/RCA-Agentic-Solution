@@ -1,0 +1,10 @@
+2025-09-02 20:00:05,475 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:00:05,475 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_200005.log
+2025-09-02 20:00:05,478 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:00:05,478 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_200005.log
+2025-09-02 20:00:05,478 - PlanningAgent - INFO - __init__:31 - Initialized PlanningAgent
+2025-09-02 20:00:05,877 - src.services.vector_service - INFO - setup_chroma:55 - Connected to existing collection: historical_tickets
+2025-09-02 20:00:05,896 - src.services.vector_service - INFO - setup_chroma:66 - Collection contains 97 documents
+2025-09-02 20:00:05,897 - CSVInspectorAgent - INFO - __init__:31 - Initialized CSVInspectorAgent
+2025-09-02 20:00:05,897 - ExecutionAgent - INFO - __init__:31 - Initialized ExecutionAgent
+2025-09-02 20:00:05,897 - ValidationAgent - INFO - __init__:31 - Initialized ValidationAgent

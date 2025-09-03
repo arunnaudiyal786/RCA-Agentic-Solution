@@ -1,0 +1,12 @@
+{
+    "ticket_id": "CSV-101",
+    "summary": "Add new employee John Doe to Marketing team",
+    "description": "New hire John Doe needs to be added to the employee database:\n- Employee ID: EMP0151\n- Name: John Doe\n- Email: john.doe@company.com\n- Department: Marketing\n- Position: Senior Marketing Specialist\n- Salary: $75000\n- Hire Date: 2024-09-01\n- Location: New York\n- Manager: EMP0025\n- Status: Active",
+    "ticket_type": "Data Update",
+    "priority": "Medium",
+    "status": "Open",
+    "created_date": "2024-09-02 10:30:00",
+    "reporter": "hr-team@company.com",
+    "affected_tables": "employees",
+    "operation_type": "INSERT"
+  }

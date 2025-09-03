@@ -1,0 +1,74 @@
+{
+  "cross_table_rules": [
+    {
+      "rule_id": "REF_001",
+      "description": "All task assignees must exist in employees table",
+      "condition": "tasks.assignee IN employees.employee_id",
+      "tables": ["tasks", "employees"],
+      "severity": "error"
+    },
+    {
+      "rule_id": "REF_002", 
+      "description": "All project managers must exist in employees table",
+      "condition": "projects.project_manager IN employees.employee_id",
+      "tables": ["projects", "employees"],
+      "severity": "error"
+    },
+    {
+      "rule_id": "REF_003",
+      "description": "All task projects must exist in projects table", 
+      "condition": "tasks.project_id IN projects.project_id",
+      "tables": ["tasks", "projects"],
+      "severity": "error"
+    },
+    {
+      "rule_id": "REF_004",
+      "description": "Employee managers must exist in employees table",
+      "condition": "employees.manager_id IN employees.employee_id",
+      "tables": ["employees"],
+      "severity": "warning"
+    }
+  ],
+  "data_quality_rules": [
+    {
+      "rule_id": "DQ_001",
+      "description": "Employee emails must be unique",
+      "rule_type": "unique",
+      "table": "employees",
+      "column": "email",
+      "severity": "error"
+    },
+    {
+      "rule_id": "DQ_002",
+      "description": "Project end date must be after start date",
+      "rule_type": "date_range",
+      "table": "projects", 
+      "condition": "end_date > start_date",
+      "severity": "error"
+    },
+    {
+      "rule_id": "DQ_003",
+      "description": "Task due date should be after creation date",
+      "rule_type": "date_range",
+      "table": "tasks",
+      "condition": "due_date > created_date", 
+      "severity": "warning"
+    },
+    {
+      "rule_id": "DQ_004",
+      "description": "Employee hire date should not be in the future",
+      "rule_type": "date_validation",
+      "table": "employees",
+      "column": "hire_date",
+      "condition": "hire_date <= today",
+      "severity": "warning"
+    }
+  ],
+  "validation_settings": {
+    "max_acceptable_error_rate": 0.05,
+    "warning_threshold": 0.15,
+    "require_referential_integrity": true,
+    "allow_soft_deletes": false,
+    "backup_before_modifications": true
+  }
+}

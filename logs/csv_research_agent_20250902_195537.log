@@ -1,0 +1,2 @@
+2025-09-02 19:55:37,206 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 19:55:37,206 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_195537.log

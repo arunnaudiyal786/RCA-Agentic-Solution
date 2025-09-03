@@ -1,0 +1,7 @@
+2025-09-02 20:51:37,095 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:51:37,095 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_205137.log
+2025-09-02 20:51:37,096 - PlanningAgent - INFO - __init__:31 - Initialized PlanningAgent
+2025-09-02 20:51:37,361 - src.services.vector_service - ERROR - setup_chroma:72 - Failed to setup ChromaDB: '_type'
+2025-09-02 20:51:37,361 - CSVInspectorAgent - INFO - __init__:31 - Initialized CSVInspectorAgent
+2025-09-02 20:51:37,361 - ExecutionAgent - INFO - __init__:31 - Initialized ExecutionAgent
+2025-09-02 20:51:37,361 - ValidationAgent - INFO - __init__:31 - Initialized ValidationAgent

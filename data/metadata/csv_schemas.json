@@ -1,0 +1,214 @@
+{
+  "employees": {
+    "table_name": "employees",
+    "description": "Employee information and organizational data",
+    "primary_key": "employee_id",
+    "columns": {
+      "employee_id": {
+        "type": "string",
+        "required": true,
+        "description": "Unique employee identifier",
+        "pattern": "^EMP\\d{4}$"
+      },
+      "name": {
+        "type": "string",
+        "required": true,
+        "description": "Employee full name",
+        "max_length": 100
+      },
+      "email": {
+        "type": "string",
+        "required": true,
+        "description": "Employee email address",
+        "pattern": "^[a-zA-Z0-9._%+-]+@company\\.com$",
+        "unique": true
+      },
+      "department": {
+        "type": "enum",
+        "required": true,
+        "description": "Employee department",
+        "values": ["Engineering", "HR", "Marketing", "Finance", "Operations", "Sales", "DevOps"]
+      },
+      "position": {
+        "type": "string",
+        "required": true,
+        "description": "Job title/position",
+        "max_length": 100
+      },
+      "salary": {
+        "type": "number",
+        "required": true,
+        "description": "Annual salary in USD",
+        "min_value": 30000,
+        "max_value": 500000
+      },
+      "hire_date": {
+        "type": "date",
+        "required": true,
+        "description": "Employee hire date",
+        "format": "YYYY-MM-DD"
+      },
+      "location": {
+        "type": "string",
+        "required": true,
+        "description": "Work location",
+        "max_length": 50
+      },
+      "manager_id": {
+        "type": "string",
+        "required": false,
+        "description": "Manager's employee ID",
+        "pattern": "^EMP\\d{4}$|^CEO\\d{3}$"
+      },
+      "status": {
+        "type": "enum",
+        "required": true,
+        "description": "Employment status",
+        "values": ["Active", "Inactive", "On Leave"]
+      }
+    }
+  },
+  "projects": {
+    "table_name": "projects", 
+    "description": "Project information and tracking data",
+    "primary_key": "project_id",
+    "columns": {
+      "project_id": {
+        "type": "string",
+        "required": true,
+        "description": "Unique project identifier",
+        "pattern": "^PROJ\\d{3}$"
+      },
+      "project_name": {
+        "type": "string",
+        "required": true,
+        "description": "Project name",
+        "max_length": 100
+      },
+      "description": {
+        "type": "string",
+        "required": false,
+        "description": "Project description",
+        "max_length": 500
+      },
+      "project_manager": {
+        "type": "string",
+        "required": true,
+        "description": "Project manager employee ID",
+        "pattern": "^EMP\\d{4}$"
+      },
+      "start_date": {
+        "type": "date",
+        "required": true,
+        "description": "Project start date",
+        "format": "YYYY-MM-DD"
+      },
+      "end_date": {
+        "type": "date",
+        "required": true,
+        "description": "Project end date",
+        "format": "YYYY-MM-DD"
+      },
+      "budget": {
+        "type": "number",
+        "required": true,
+        "description": "Project budget in USD",
+        "min_value": 1000,
+        "max_value": 10000000
+      },
+      "status": {
+        "type": "enum",
+        "required": true,
+        "description": "Project status",
+        "values": ["Planning", "In Progress", "Completed", "On Hold", "Cancelled"]
+      },
+      "department": {
+        "type": "enum",
+        "required": true,
+        "description": "Owning department",
+        "values": ["Engineering", "HR", "Marketing", "Finance", "Operations", "Sales"]
+      },
+      "priority": {
+        "type": "enum",
+        "required": true,
+        "description": "Project priority level",
+        "values": ["Low", "Medium", "High", "Critical"]
+      }
+    }
+  },
+  "tasks": {
+    "table_name": "tasks",
+    "description": "Task tracking and assignment data",
+    "primary_key": "task_id",
+    "columns": {
+      "task_id": {
+        "type": "string",
+        "required": true,
+        "description": "Unique task identifier",
+        "pattern": "^TASK\\d{3}$"
+      },
+      "task_name": {
+        "type": "string",
+        "required": true,
+        "description": "Task name/title",
+        "max_length": 100
+      },
+      "description": {
+        "type": "string",
+        "required": false,
+        "description": "Task description",
+        "max_length": 500
+      },
+      "assignee": {
+        "type": "string",
+        "required": true,
+        "description": "Assigned employee ID",
+        "pattern": "^EMP\\d{4}$"
+      },
+      "project_id": {
+        "type": "string",
+        "required": true,
+        "description": "Associated project ID",
+        "pattern": "^PROJ\\d{3}$"
+      },
+      "priority": {
+        "type": "enum",
+        "required": true,
+        "description": "Task priority level",
+        "values": ["Low", "Medium", "High", "Critical"]
+      },
+      "status": {
+        "type": "enum",
+        "required": true,
+        "description": "Task status",
+        "values": ["To Do", "In Progress", "Done", "Blocked"]
+      },
+      "due_date": {
+        "type": "date",
+        "required": true,
+        "description": "Task due date",
+        "format": "YYYY-MM-DD"
+      },
+      "created_date": {
+        "type": "date",
+        "required": true,
+        "description": "Task creation date",
+        "format": "YYYY-MM-DD"
+      },
+      "estimated_hours": {
+        "type": "number",
+        "required": false,
+        "description": "Estimated effort in hours",
+        "min_value": 0,
+        "max_value": 1000
+      },
+      "actual_hours": {
+        "type": "number",
+        "required": false,
+        "description": "Actual effort in hours",
+        "min_value": 0,
+        "max_value": 1000
+      }
+    }
+  }
+}

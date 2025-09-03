@@ -1,0 +1,84 @@
+2025-09-02 20:31:23,551 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:31:23,551 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_203123.log
+2025-09-02 20:31:23,551 - PlanningAgent - INFO - __init__:31 - Initialized PlanningAgent
+2025-09-02 20:31:23,644 - src.services.vector_service - INFO - setup_chroma:55 - Connected to existing collection: historical_tickets
+2025-09-02 20:31:23,656 - src.services.vector_service - INFO - setup_chroma:66 - Collection contains 97 documents
+2025-09-02 20:31:23,656 - CSVInspectorAgent - INFO - __init__:31 - Initialized CSVInspectorAgent
+2025-09-02 20:31:23,656 - ExecutionAgent - INFO - __init__:31 - Initialized ExecutionAgent
+2025-09-02 20:31:23,656 - ValidationAgent - INFO - __init__:31 - Initialized ValidationAgent
+2025-09-02 20:31:23,661 - langgraph_api.graph - INFO - register_graph:57 - {'graph_id': 'csv_research_agent', 'event': "Registering graph with id 'csv_research_agent'", 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_api.graph', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:31:23.661469Z'}
+2025-09-02 20:31:23,685 - langgraph_runtime_inmem.queue - INFO - queue:72 - {'event': 'Starting 1 background workers', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:31:23.685723Z'}
+2025-09-02 20:31:23,685 - langgraph_runtime_inmem.queue - INFO - queue:89 - {'max': 1, 'available': 1, 'active': 0, 'event': 'Worker stats', 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:31:23.685971Z'}
+2025-09-02 20:31:24,188 - langgraph_runtime_inmem.queue - INFO - queue:127 - {'n_pending': 0, 'max_age_secs': None, 'med_age_secs': None, 'n_running': 0, 'event': 'Queue stats', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:31:24.188065Z'}
+2025-09-02 20:32:01,011 - langgraph_api.server - WARNING - __call__:88 - {'method': 'GET', 'path': '/assistants', 'status': 405, 'latency_ms': 1, 'route': '/assistants', 'path_params': {}, 'query_string': '', 'proto': '1.1', 'req_header': {}, 'res_header': {}, 'event': 'GET /assistants 405 1ms', 'thread_name': 'MainThread', 'logger': 'langgraph_api.server', 'level': 'warning', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:32:01.011343Z'}
+2025-09-02 20:32:23,828 - langgraph_runtime_inmem.queue - INFO - queue:89 - {'max': 1, 'available': 1, 'active': 0, 'event': 'Worker stats', 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:32:23.828044Z'}
+2025-09-02 20:32:24,330 - langgraph_runtime_inmem.queue - INFO - queue:127 - {'n_pending': 0, 'max_age_secs': None, 'med_age_secs': None, 'n_running': 0, 'event': 'Queue stats', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:32:24.330019Z'}
+2025-09-02 20:32:27,053 - langgraph_api.server - WARNING - __call__:88 - {'method': 'GET', 'path': '/assistants/{assistant_id}', 'status': 422, 'latency_ms': 0, 'route': '/assistants/{assistant_id}', 'path_params': {'assistant_id': 'search'}, 'query_string': '', 'proto': '1.1', 'req_header': {}, 'res_header': {}, 'event': 'GET /assistants/search 422 0ms', 'thread_name': 'MainThread', 'logger': 'langgraph_api.server', 'level': 'warning', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:32:27.053450Z'}
+2025-09-02 20:32:44,034 - langgraph_api.server - WARNING - __call__:88 - {'method': 'GET', 'path': '/assistants', 'status': 405, 'latency_ms': 0, 'route': '/assistants', 'path_params': {}, 'query_string': '', 'proto': '1.1', 'req_header': {}, 'res_header': {}, 'event': 'GET /assistants 405 0ms', 'thread_name': 'MainThread', 'logger': 'langgraph_api.server', 'level': 'warning', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:32:44.034648Z'}
+2025-09-02 20:32:52,714 - langgraph_api.auth.custom - INFO - get_auth_instance:61 - {'langgraph_auth': 'None', 'event': 'Getting auth instance: None', 'thread_name': 'MainThread', 'logger': 'langgraph_api.auth.custom', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:32:52.714375Z', 'path': '/assistants/search', 'method': 'POST'}
+2025-09-02 20:33:20,392 - langgraph_api.models.run - INFO - create_valid_run:312 - {'run_id': '01990cfe-0e08-74f8-a858-62b36e1fb4b0', 'thread_id': 'c09e14ad-2a39-4dd3-8e78-0b0f7feae16d', 'assistant_id': 'f25bba3f-3d6c-5673-9675-5f64078b2ec5', 'multitask_strategy': 'enqueue', 'stream_mode': ['values'], 'temporary': False, 'after_seconds': 0, 'if_not_exists': 'reject', 'stream_resumable': False, 'run_create_ms': 1, 'run_put_ms': 0, 'checkpoint_id': 'None', 'event': 'Created run', 'thread_name': 'MainThread', 'logger': 'langgraph_api.models.run', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:33:20.392313Z', 'request_id': '1be467e7-b2b0-491d-9961-333f4318bc30', 'path': '/threads/{thread_id}/runs', 'method': 'POST'}
+2025-09-02 20:33:20,959 - langgraph_api.worker - INFO - worker:111 - {'run_started_at': '2025-09-03T00:33:20.959013+00:00', 'run_creation_ms': 1, 'run_queue_ms': 566, 'run_stream_start_ms': 0, 'temporary': False, 'resumable': False, 'event': 'Starting background run', 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_api.worker', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:33:20.959132Z', 'run_id': '01990cfe-0e08-74f8-a858-62b36e1fb4b0', 'run_attempt': 1, 'thread_id': 'c09e14ad-2a39-4dd3-8e78-0b0f7feae16d', 'assistant_id': 'f25bba3f-3d6c-5673-9675-5f64078b2ec5', 'graph_id': 'csv_research_agent', 'request_id': '1be467e7-b2b0-491d-9961-333f4318bc30'}
+2025-09-02 20:33:21,002 - src.core.workflow - INFO - _planning_node:128 - Starting planning phase for workflow b5cd602a-5516-4fb8-bddd-5489d0ea1055
+2025-09-02 20:33:21,003 - src.agents.planning_agent - INFO - execute:112 - Planning agent executing for ticket CSV-101
+2025-09-02 20:33:23,964 - langgraph_runtime_inmem.queue - INFO - queue:89 - {'max': 1, 'available': 0, 'active': 1, 'event': 'Worker stats', 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:33:23.964223Z'}
+2025-09-02 20:33:24,466 - langgraph_runtime_inmem.queue - INFO - queue:127 - {'n_pending': 0, 'n_running': 1, 'max_age_secs': datetime.datetime(2025, 9, 3, 0, 33, 20, 392262, tzinfo=datetime.timezone.utc), 'med_age_secs': datetime.datetime(2025, 9, 3, 0, 33, 20, 392262, tzinfo=datetime.timezone.utc), 'event': 'Queue stats', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:33:24.466345Z'}
+2025-09-02 20:33:26,481 - src.agents.planning_agent - INFO - _analyze_ticket:185 - Ticket analysis completed successfully
+2025-09-02 20:33:26,490 - src.agents.planning_agent - ERROR - _retrieve_historical_context:227 - Historical context retrieval failed: Blocking call to os.mkdir
+
+Heads up! LangGraph dev identified a synchronous blocking call in your code. When running in an ASGI web server, blocking calls can degrade performance for everyone since they tie up the event loop.
+
+Here are your options to fix this:
+
+1. Best approach: Convert any blocking code to use async/await patterns
+   For example, use 'await aiohttp.get()' instead of 'requests.get()'
+
+2. Quick fix: Move blocking operations to a separate thread
+   Example: 'await asyncio.to_thread(your_blocking_function)'
+
+3. Override (if you can't change the code):
+   - For development: Run 'langgraph dev --allow-blocking'
+   - For deployment: Set 'BG_JOB_ISOLATED_LOOPS=true' environment variable
+
+These blocking operations can prevent health checks and slow down other runs in your deployment. Following these recommendations will help keep your LangGraph application running smoothly!
+2025-09-02 20:33:26,491 - src.agents.planning_agent - ERROR - execute:150 - Planning agent failed: 'csv_metadata'
+2025-09-02 20:33:26,492 - src.core.workflow - ERROR - _planning_node:146 - Planning phase failed: 'csv_metadata'
+2025-09-02 20:33:26,495 - src.core.workflow - INFO - _csv_inspection_node:152 - Starting CSV inspection phase
+2025-09-02 20:33:26,495 - CSVInspectorAgent - ERROR - validate_state:81 - Missing required state fields: ['csv_metadata', 'business_rules']
+2025-09-02 20:33:26,496 - src.core.workflow - ERROR - _csv_inspection_node:168 - CSV inspection failed: Missing required state fields: ('jira_ticket', 'csv_metadata', 'business_rules')
+2025-09-02 20:33:26,498 - src.core.workflow - ERROR - _error_handler_node:257 - Workflow error: Missing required state fields: ('jira_ticket', 'csv_metadata', 'business_rules')
+2025-09-02 20:33:26,500 - langgraph_api.worker - INFO - worker:236 - {'run_id': '01990cfe-0e08-74f8-a858-62b36e1fb4b0', 'run_attempt': 1, 'run_created_at': '2025-09-03T00:33:20.392262+00:00', 'run_started_at': '2025-09-03T00:33:20.959013+00:00', 'run_ended_at': '2025-09-03T00:33:26.500531+00:00', 'run_exec_ms': 5541, 'run_completed_in_ms': 6109, 'event': 'Background run succeeded', 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_api.worker', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:33:26.500585Z', 'thread_id': 'c09e14ad-2a39-4dd3-8e78-0b0f7feae16d', 'assistant_id': 'f25bba3f-3d6c-5673-9675-5f64078b2ec5', 'graph_id': 'csv_research_agent', 'request_id': '1be467e7-b2b0-491d-9961-333f4318bc30'}
+2025-09-02 20:34:03,283 - langgraph_api.models.run - INFO - create_valid_run:312 - {'run_id': '01990cfe-b593-76a9-b964-015a3a93cd1b', 'thread_id': '5a00c11b-a101-427d-aed7-f3c37294776b', 'assistant_id': 'f25bba3f-3d6c-5673-9675-5f64078b2ec5', 'multitask_strategy': 'enqueue', 'stream_mode': ['values'], 'temporary': False, 'after_seconds': 0, 'if_not_exists': 'reject', 'stream_resumable': False, 'run_create_ms': 1, 'run_put_ms': 0, 'checkpoint_id': 'None', 'event': 'Created run', 'thread_name': 'MainThread', 'logger': 'langgraph_api.models.run', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:34:03.283702Z', 'request_id': '93858ed5-98d0-4c98-9ae3-991b54d0eec3', 'path': '/threads/{thread_id}/runs', 'method': 'POST'}
+2025-09-02 20:34:04,050 - langgraph_api.worker - INFO - worker:111 - {'run_started_at': '2025-09-03T00:34:04.049915+00:00', 'run_creation_ms': 1, 'run_queue_ms': 766, 'run_stream_start_ms': 0, 'temporary': False, 'resumable': False, 'event': 'Starting background run', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_api.worker', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:34:04.050056Z', 'run_id': '01990cfe-b593-76a9-b964-015a3a93cd1b', 'run_attempt': 1, 'thread_id': '5a00c11b-a101-427d-aed7-f3c37294776b', 'assistant_id': 'f25bba3f-3d6c-5673-9675-5f64078b2ec5', 'graph_id': 'csv_research_agent', 'request_id': '93858ed5-98d0-4c98-9ae3-991b54d0eec3'}
+2025-09-02 20:34:04,053 - src.core.workflow - INFO - _planning_node:128 - Starting planning phase for workflow 771efb83-c7e8-4d4b-b8ea-8947d2504e71
+2025-09-02 20:34:04,054 - src.agents.planning_agent - INFO - execute:112 - Planning agent executing for ticket CSV-101
+2025-09-02 20:34:09,274 - src.agents.planning_agent - INFO - _analyze_ticket:185 - Ticket analysis completed successfully
+2025-09-02 20:34:09,279 - src.agents.planning_agent - ERROR - _retrieve_historical_context:227 - Historical context retrieval failed: Blocking call to os.mkdir
+
+Heads up! LangGraph dev identified a synchronous blocking call in your code. When running in an ASGI web server, blocking calls can degrade performance for everyone since they tie up the event loop.
+
+Here are your options to fix this:
+
+1. Best approach: Convert any blocking code to use async/await patterns
+   For example, use 'await aiohttp.get()' instead of 'requests.get()'
+
+2. Quick fix: Move blocking operations to a separate thread
+   Example: 'await asyncio.to_thread(your_blocking_function)'
+
+3. Override (if you can't change the code):
+   - For development: Run 'langgraph dev --allow-blocking'
+   - For deployment: Set 'BG_JOB_ISOLATED_LOOPS=true' environment variable
+
+These blocking operations can prevent health checks and slow down other runs in your deployment. Following these recommendations will help keep your LangGraph application running smoothly!
+2025-09-02 20:34:21,494 - src.agents.planning_agent - INFO - _generate_resolution_plan:272 - Generated resolution plan with 0 steps
+2025-09-02 20:34:21,495 - src.agents.planning_agent - INFO - execute:146 - Planning completed with confidence score: 0.77
+2025-09-02 20:34:21,496 - src.core.workflow - ERROR - _planning_node:146 - Planning phase failed: 'agent_performance'
+2025-09-02 20:34:21,499 - src.core.workflow - INFO - _csv_inspection_node:152 - Starting CSV inspection phase
+2025-09-02 20:34:21,500 - src.agents.csv_inspector_agent - INFO - execute:39 - CSV Inspector agent executing
+2025-09-02 20:34:21,501 - src.agents.csv_inspector_agent - INFO - execute:51 - Inspecting CSV file: employees
+2025-09-02 20:34:21,513 - src.agents.csv_inspector_agent - INFO - _inspect_csv_file:176 - Inspected employees: 11 records, 1 issues
+2025-09-02 20:34:21,515 - src.agents.csv_inspector_agent - INFO - execute:78 - CSV inspection completed for 1 tables
+2025-09-02 20:34:21,515 - src.core.workflow - ERROR - _csv_inspection_node:168 - CSV inspection failed: 'agent_performance'
+2025-09-02 20:34:21,518 - src.core.workflow - ERROR - _error_handler_node:257 - Workflow error: 'agent_performance'
+2025-09-02 20:34:21,520 - langgraph_api.worker - INFO - worker:236 - {'run_id': '01990cfe-b593-76a9-b964-015a3a93cd1b', 'run_attempt': 1, 'run_created_at': '2025-09-03T00:34:03.283667+00:00', 'run_started_at': '2025-09-03T00:34:04.049915+00:00', 'run_ended_at': '2025-09-03T00:34:21.520364+00:00', 'run_exec_ms': 17470, 'run_completed_in_ms': 18238, 'event': 'Background run succeeded', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_api.worker', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:34:21.520421Z', 'thread_id': '5a00c11b-a101-427d-aed7-f3c37294776b', 'assistant_id': 'f25bba3f-3d6c-5673-9675-5f64078b2ec5', 'graph_id': 'csv_research_agent', 'request_id': '93858ed5-98d0-4c98-9ae3-991b54d0eec3'}
+2025-09-02 20:34:24,090 - langgraph_runtime_inmem.queue - INFO - queue:89 - {'max': 1, 'available': 1, 'active': 0, 'event': 'Worker stats', 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:34:24.090193Z'}
+2025-09-02 20:34:24,591 - langgraph_runtime_inmem.queue - INFO - queue:127 - {'n_pending': 0, 'max_age_secs': None, 'med_age_secs': None, 'n_running': 0, 'event': 'Queue stats', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:34:24.591540Z'}

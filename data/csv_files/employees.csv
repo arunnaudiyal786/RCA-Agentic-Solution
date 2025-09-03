@@ -1,0 +1,12 @@
+employee_id,name,email,department,position,salary,hire_date,location,manager_id,status
+EMP0001,Alice Johnson,alice.johnson@company.com,Engineering,VP Engineering,150000,2020-01-15,San Francisco,CEO001,Active
+EMP0002,Bob Smith,bob.smith@company.com,HR,HR Director,120000,2020-03-01,New York,EMP0001,Active
+EMP0003,Carol Davis,carol.davis@company.com,Marketing,Marketing Manager,95000,2021-06-15,Chicago,EMP0001,Active
+EMP0004,David Wilson,david.wilson@company.com,Engineering,Senior Developer,110000,2021-09-01,San Francisco,EMP0001,Active
+EMP0005,Eva Brown,eva.brown@company.com,Finance,Finance Manager,105000,2020-11-15,New York,EMP0001,Active
+EMP0010,Frank Miller,frank.miller@company.com,Engineering,Lead Developer,125000,2019-05-01,San Francisco,EMP0001,Active
+EMP0015,Grace Taylor,grace.taylor@company.com,Operations,Operations Manager,100000,2021-02-01,Austin,EMP0001,Active
+EMP0020,Henry Clark,henry.clark@company.com,Engineering,DevOps Engineer,95000,2021-12-01,Remote,EMP0004,Active
+EMP0025,Iris Lee,iris.lee@company.com,Marketing,Senior Marketing Specialist,85000,2022-03-15,Los Angeles,EMP0003,Active
+EMP0030,Jack Green,jack.green@company.com,Sales,Sales Manager,90000,2022-01-01,Boston,EMP0001,Active
+EMP0035,Kate Adams,kate.adams@company.com,HR,HR Coordinator,70000,2022-08-01,New York,EMP0002,Active

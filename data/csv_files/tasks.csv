@@ -1,0 +1,16 @@
+task_id,task_name,description,assignee,project_id,priority,status,due_date,created_date,estimated_hours,actual_hours
+TASK001,Database Schema Design,Design database schema for employee portal,EMP0004,PROJ002,High,In Progress,2024-09-15,2024-08-01,40,25
+TASK002,Frontend Development,Develop React frontend for employee portal,EMP0020,PROJ002,Medium,To Do,2024-10-01,2024-08-01,80,0
+TASK003,API Development,Create REST APIs for employee portal,EMP0010,PROJ002,High,To Do,2024-09-30,2024-08-01,60,0
+TASK004,Website Mockups,Create visual mockups for website redesign,EMP0025,PROJ001,Medium,Done,2024-02-15,2024-01-15,20,18
+TASK005,Content Migration,Migrate existing content to new website,EMP0025,PROJ001,Low,In Progress,2024-05-30,2024-03-01,30,15
+TASK006,Cloud Infrastructure Setup,Set up AWS infrastructure for data migration,EMP0020,PROJ003,Critical,Done,2024-04-01,2024-03-01,50,48
+TASK007,Data Backup Procedures,Implement backup procedures for migration,EMP0020,PROJ003,High,In Progress,2024-09-15,2024-03-15,25,12
+TASK008,Analytics Dashboard Design,Design customer analytics dashboard UI,EMP0004,PROJ004,Medium,To Do,2024-09-01,2024-04-01,35,0
+TASK009,Data Pipeline Implementation,Build data pipeline for customer analytics,EMP0010,PROJ004,High,To Do,2024-08-15,2024-04-01,45,0
+TASK010,HRIS System Assessment,Assess current HRIS system capabilities,EMP0035,PROJ005,Medium,Done,2024-06-01,2024-05-01,15,16
+TASK011,Vendor Evaluation,Evaluate HRIS upgrade vendors and solutions,EMP0002,PROJ005,High,In Progress,2024-08-15,2024-05-15,30,20
+TASK012,Onboarding Workflow Design,Design new employee onboarding workflow,EMP0035,PROJ025,Medium,In Progress,2024-10-15,2024-06-01,25,15
+TASK013,Marketing Campaign Strategy,Develop Q1 marketing campaign strategy,EMP0003,PROJ045,High,Done,2024-02-15,2024-01-01,40,35
+TASK014,Campaign Asset Creation,Create marketing assets for Q1 campaign,EMP0025,PROJ045,Medium,Done,2024-03-01,2024-01-15,50,52
+TASK015,Monitoring Tools Selection,Select and configure monitoring tools,EMP0020,PROJ049,High,In Progress,2024-08-01,2024-06-01,35,20

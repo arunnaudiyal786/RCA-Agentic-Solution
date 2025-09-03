@@ -1,0 +1,14 @@
+2025-09-02 20:52:14,533 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:52:14,533 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_205214.log
+2025-09-02 20:52:14,533 - PlanningAgent - INFO - __init__:31 - Initialized PlanningAgent
+2025-09-02 20:52:14,635 - src.services.vector_service - INFO - setup_chroma:55 - Connected to existing collection: historical_tickets
+2025-09-02 20:52:14,646 - src.services.vector_service - INFO - setup_chroma:66 - Collection contains 97 documents
+2025-09-02 20:52:14,646 - CSVInspectorAgent - INFO - __init__:31 - Initialized CSVInspectorAgent
+2025-09-02 20:52:14,646 - ExecutionAgent - INFO - __init__:31 - Initialized ExecutionAgent
+2025-09-02 20:52:14,646 - ValidationAgent - INFO - __init__:31 - Initialized ValidationAgent
+2025-09-02 20:52:14,652 - langgraph_api.graph - INFO - register_graph:57 - {'graph_id': 'csv_research_agent', 'event': "Registering graph with id 'csv_research_agent'", 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_api.graph', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:52:14.652912Z'}
+2025-09-02 20:52:14,682 - langgraph_runtime_inmem.queue - INFO - queue:72 - {'event': 'Starting 1 background workers', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:52:14.682376Z'}
+2025-09-02 20:52:14,682 - langgraph_runtime_inmem.queue - INFO - queue:89 - {'max': 1, 'available': 1, 'active': 0, 'event': 'Worker stats', 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:52:14.682639Z'}
+2025-09-02 20:52:15,183 - langgraph_runtime_inmem.queue - INFO - queue:127 - {'n_pending': 0, 'max_age_secs': None, 'med_age_secs': None, 'n_running': 0, 'event': 'Queue stats', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:52:15.183947Z'}
+2025-09-02 20:52:18,721 - langgraph_runtime_inmem.queue - INFO - queue:140 - {'event': 'Shutting down background workers', 'thread_name': 'MainThread', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:52:18.721571Z'}
+2025-09-02 20:52:18,721 - langgraph_api.graph - INFO - stop_remote_graphs:441 - {'event': 'Shutting down remote graphs', 'thread_name': 'MainThread', 'logger': 'langgraph_api.graph', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:52:18.721926Z'}

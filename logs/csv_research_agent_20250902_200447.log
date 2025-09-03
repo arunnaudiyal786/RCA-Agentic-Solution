@@ -1,0 +1,43 @@
+2025-09-02 20:04:47,906 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:04:47,906 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_200447.log
+2025-09-02 20:04:47,909 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:04:47,909 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_200447.log
+2025-09-02 20:04:47,909 - PlanningAgent - INFO - __init__:31 - Initialized PlanningAgent
+2025-09-02 20:04:48,041 - src.services.vector_service - INFO - setup_chroma:55 - Connected to existing collection: historical_tickets
+2025-09-02 20:04:48,052 - src.services.vector_service - INFO - setup_chroma:66 - Collection contains 97 documents
+2025-09-02 20:04:48,052 - CSVInspectorAgent - INFO - __init__:31 - Initialized CSVInspectorAgent
+2025-09-02 20:04:48,052 - ExecutionAgent - INFO - __init__:31 - Initialized ExecutionAgent
+2025-09-02 20:04:48,052 - ValidationAgent - INFO - __init__:31 - Initialized ValidationAgent
+2025-09-02 20:04:48,058 - src.core.workflow - WARNING - get_workflow_graph:385 - Could not generate graph visualization: Install grandalf to draw graphs: `pip install grandalf`.
+2025-09-02 20:04:48,058 - src.core.workflow - INFO - execute_workflow:354 - Starting workflow execution for ticket CSV-101
+2025-09-02 20:04:48,059 - src.core.workflow - INFO - _planning_node:120 - Starting planning phase for workflow cacfdf45-5676-4250-8f55-7c26d46da2ab
+2025-09-02 20:04:48,059 - src.agents.planning_agent - INFO - execute:112 - Planning agent executing for ticket CSV-101
+2025-09-02 20:04:55,297 - src.agents.planning_agent - INFO - _analyze_ticket:185 - Ticket analysis completed successfully
+2025-09-02 20:04:55,320 - sentence_transformers.SentenceTransformer - INFO - __init__:219 - Use pytorch device_name: mps
+2025-09-02 20:04:55,320 - sentence_transformers.SentenceTransformer - INFO - __init__:227 - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-02 20:04:56,735 - src.utils.embeddings_utils - INFO - _initialize_model:56 - Initialized SentenceTransformer model: all-MiniLM-L6-v2
+2025-09-02 20:04:56,740 - src.utils.embeddings_utils - INFO - _load_cache:80 - Loaded 100 cached embeddings
+2025-09-02 20:04:56,803 - src.services.vector_service - INFO - search_similar_tickets:220 - Found 5 similar tickets
+2025-09-02 20:04:56,803 - src.agents.planning_agent - INFO - _retrieve_historical_context:223 - Retrieved 5 similar historical tickets
+2025-09-02 20:05:11,009 - src.agents.planning_agent - INFO - _generate_resolution_plan:272 - Generated resolution plan with 0 steps
+2025-09-02 20:05:11,010 - src.agents.planning_agent - INFO - execute:146 - Planning completed with confidence score: 0.65
+2025-09-02 20:05:11,010 - src.core.workflow - INFO - _planning_node:134 - Planning phase completed successfully
+2025-09-02 20:05:11,011 - src.core.workflow - INFO - _csv_inspection_node:144 - Starting CSV inspection phase
+2025-09-02 20:05:11,011 - src.agents.csv_inspector_agent - INFO - execute:39 - CSV Inspector agent executing
+2025-09-02 20:05:11,011 - src.agents.csv_inspector_agent - INFO - execute:51 - Inspecting CSV file: employees
+2025-09-02 20:05:11,016 - src.agents.csv_inspector_agent - INFO - _inspect_csv_file:176 - Inspected employees: 11 records, 1 issues
+2025-09-02 20:05:11,017 - src.agents.csv_inspector_agent - INFO - execute:78 - CSV inspection completed for 1 tables
+2025-09-02 20:05:11,017 - src.core.workflow - INFO - _csv_inspection_node:156 - CSV inspection phase completed successfully
+2025-09-02 20:05:11,018 - src.core.workflow - INFO - _human_approval_node:166 - Awaiting human approval
+2025-09-02 20:05:11,018 - src.core.workflow - INFO - _request_human_approval:313 - Human approval requested - waiting for input...
+2025-09-02 20:05:11,019 - src.core.workflow - INFO - _execution_node:188 - Starting execution phase
+2025-09-02 20:05:11,019 - src.agents.execution_agent - INFO - execute:31 - Execution agent starting
+2025-09-02 20:05:11,019 - src.agents.execution_agent - WARNING - execute:40 - Resolution plan has no steps to execute
+2025-09-02 20:05:11,019 - src.core.workflow - INFO - _execution_node:202 - Execution phase completed successfully
+2025-09-02 20:05:11,020 - src.core.workflow - INFO - _validation_node:212 - Starting validation phase
+2025-09-02 20:05:11,020 - src.agents.validation_agent - INFO - execute:38 - Validation agent starting comprehensive validation
+2025-09-02 20:05:11,020 - src.agents.validation_agent - WARNING - execute:44 - No execution results to validate
+2025-09-02 20:05:11,020 - src.core.workflow - INFO - _validation_node:226 - Validation phase completed successfully
+2025-09-02 20:05:11,021 - src.core.workflow - INFO - _completion_node:236 - Workflow completed
+2025-09-02 20:05:11,021 - src.core.workflow - INFO - _completion_node:242 - Workflow summary: {'workflow_id': 'cacfdf45-5676-4250-8f55-7c26d46da2ab', 'status': 'completed', 'ticket_id': 'CSV-101', 'created_at': '2025-09-02T20:04:48.058607', 'updated_at': '2025-09-02T20:05:11.021457', 'has_plan': True, 'plan_confidence': 0.6464790534973145, 'approval_status': 'pending', 'execution_progress': {'total_steps': 0, 'completed_steps': 0, 'failed_steps': 0}, 'validation_status': 'completed', 'total_records_affected': 0, 'error_message': None}
+2025-09-02 20:05:11,022 - src.core.workflow - INFO - execute_workflow:361 - Workflow completed with status: WorkflowStatus.COMPLETED

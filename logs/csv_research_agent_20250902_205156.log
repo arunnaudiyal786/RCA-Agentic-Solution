@@ -1,0 +1,21 @@
+2025-09-02 20:51:56,570 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:51:56,570 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_205156.log
+2025-09-02 20:51:56,570 - PlanningAgent - INFO - __init__:31 - Initialized PlanningAgent
+2025-09-02 20:51:56,575 - root - INFO - setup_logging:65 - Logging configured at INFO level
+2025-09-02 20:51:56,575 - root - INFO - setup_logging:67 - Logs will be written to: logs/csv_research_agent_20250902_205156.log
+2025-09-02 20:51:56,575 - PlanningAgent - INFO - __init__:31 - Initialized PlanningAgent
+2025-09-02 20:51:56,674 - src.services.vector_service - INFO - setup_chroma:55 - Connected to existing collection: historical_tickets
+2025-09-02 20:51:56,691 - src.services.vector_service - INFO - setup_chroma:66 - Collection contains 97 documents
+2025-09-02 20:51:56,691 - CSVInspectorAgent - INFO - __init__:31 - Initialized CSVInspectorAgent
+2025-09-02 20:51:56,691 - ExecutionAgent - INFO - __init__:31 - Initialized ExecutionAgent
+2025-09-02 20:51:56,691 - ValidationAgent - INFO - __init__:31 - Initialized ValidationAgent
+2025-09-02 20:51:56,697 - langgraph_api.graph - INFO - register_graph:57 - {'graph_id': 'csv_research_agent', 'event': "Registering graph with id 'csv_research_agent'", 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_api.graph', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:51:56.697918Z'}
+2025-09-02 20:51:56,733 - langgraph_runtime_inmem.queue - INFO - queue:72 - {'event': 'Starting 1 background workers', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:51:56.733851Z'}
+2025-09-02 20:51:56,734 - langgraph_runtime_inmem.queue - INFO - queue:89 - {'max': 1, 'available': 1, 'active': 0, 'event': 'Worker stats', 'thread_name': 'ThreadPoolExecutor-1_1', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:51:56.734188Z'}
+2025-09-02 20:51:56,757 - src.services.vector_service - ERROR - setup_chroma:72 - Failed to setup ChromaDB: '_type'
+2025-09-02 20:51:56,757 - CSVInspectorAgent - INFO - __init__:31 - Initialized CSVInspectorAgent
+2025-09-02 20:51:56,757 - ExecutionAgent - INFO - __init__:31 - Initialized ExecutionAgent
+2025-09-02 20:51:56,757 - ValidationAgent - INFO - __init__:31 - Initialized ValidationAgent
+2025-09-02 20:51:57,235 - langgraph_runtime_inmem.queue - INFO - queue:127 - {'n_pending': 0, 'max_age_secs': None, 'med_age_secs': None, 'n_running': 0, 'event': 'Queue stats', 'thread_name': 'ThreadPoolExecutor-1_0', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:51:57.235048Z'}
+2025-09-02 20:52:04,316 - langgraph_runtime_inmem.queue - INFO - queue:140 - {'event': 'Shutting down background workers', 'thread_name': 'MainThread', 'logger': 'langgraph_runtime_inmem.queue', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:52:04.316049Z'}
+2025-09-02 20:52:04,316 - langgraph_api.graph - INFO - stop_remote_graphs:441 - {'event': 'Shutting down remote graphs', 'thread_name': 'MainThread', 'logger': 'langgraph_api.graph', 'level': 'info', 'api_variant': 'local_dev', 'langgraph_api_version': '0.4.9', 'timestamp': '2025-09-03T00:52:04.316401Z'}

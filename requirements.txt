@@ -1,0 +1,49 @@
+# Core LangGraph and LangChain
+langgraph
+langgraph-prebuilt
+langgraph-sdk
+langgraph-checkpoint-sqlite
+langsmith
+langchain-community
+langchain-core
+langchain-openai
+notebook
+tavily-python
+wikipedia
+trustcall
+langgraph-cli[inmem]
+
+# Data Processing
+pandas
+numpy
+openpyxl
+
+# Vector Database
+chromadb
+sentence-transformers
+
+# HTTP and API
+requests
+aiohttp
+
+# Validation and Serialization
+pydantic
+pydantic-settings
+marshmallow
+
+# Utilities
+python-dotenv
+click
+rich
+tqdm
+
+# Testing
+pytest
+pytest-asyncio
+pytest-mock
+
+# Development
+black
+isort
+flake8
+mypy
